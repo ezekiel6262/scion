@@ -24,7 +24,7 @@
     "@peerfolio/privy-near-connect": "^0.0.8",
     "@privy-io/js-sdk-core": "^0.83.0",
     "buffer": "^6.0.3",
-    "jose": "^4.15.9",
+    "jose": "^6.3.1",
     "libphonenumber-js": "^1.13.19",
     "pg": "8.23.1",
     "react": "18.3.1",
