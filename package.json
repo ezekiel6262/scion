@@ -18,29 +18,29 @@
     "model": "esbuild scripts/rerun-model.ts --bundle --platform=node --format=esm --outfile=.test/model.mjs --log-level=warning && node .test/model.mjs"
   },
   "dependencies": {
-    "@fastnear/intents": "^2.5.0",
+    "@fastnear/intents": "^2.6.0",
     "@hot-labs/near-connect": "^0.12.0",
-    "@noble/curves": "^1.9.1",
+    "@noble/curves": "^2.5.1",
     "@peerfolio/privy-near-connect": "^0.0.8",
-    "@privy-io/js-sdk-core": "^0.79.4",
+    "@privy-io/js-sdk-core": "^0.83.0",
     "buffer": "^6.0.3",
-    "jose": "^4.15.9",
-    "libphonenumber-js": "^1.12.10",
+    "jose": "^6.3.1",
+    "libphonenumber-js": "^1.13.19",
     "pg": "8.23.1",
-    "react": "18.3.1",
-    "react-dom": "18.3.1",
-    "zod": "^3.25.76"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^22.10.2",
+    "@types/node": "^26.6.12",
     "@types/pg": "8.23.1",
-    "@types/react": "18.3.12",
-    "@types/react-dom": "18.3.1",
-    "@vitejs/plugin-react": "^6.2.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "esbuild": "^0.28.2",
     "ffmpeg-static": "^5.3.0",
-    "typescript": "5.6.3",
-    "vite": "^8.3.6",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
     "vite-plugin-singlefile": "^2.3.4"
   }
 }
